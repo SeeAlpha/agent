@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "larkRun": null,
+  "profiles": {
+    "default": {
+      "larkProfile": "<LARK_CLI_PROFILE>",
+      "appId": "cli_xxxxxxxxxxxxxxxx",
+      "tenantKey": "xxxxxxxxxxxxxxxx",
+      "userOpenId": "ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "botOpenId": "ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "botName": "SeeAlpha"
+    }
+  },
+  "knownInternalChats": {
+    "<CHAT_LABEL_1>": "oc_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "<CHAT_LABEL_2>": "oc_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "notifyChat": "<CHAT_LABEL_2>",
+  "discovery": { "mode": "all-internal", "refreshMinutes": 5 },
+  "event": { "key": "im.message.receive_v1" }
+}

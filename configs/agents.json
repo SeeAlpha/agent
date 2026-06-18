@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "defaults": {
+    "lark": "seedao",
+    "kimi": "default",
+    "pollIntervalMs": 4000,
+    "contextSize": 6,
+    "reactionEmoji": "Status_PrivateMessage",
+    "queuedReactionEmoji": "OnIt"
+  },
+  "agents": {
+    "seealpha-user": {
+      "enabled": true,
+      "soul": "seealpha",
+      "workspace": "seealpha",
+      "identity": "user",
+      "lark": "seedao",
+      "listen": "all",
+      "exclude": [],
+      "capture": true,
+      "trigger": "mention",
+      "triggerPrefix": "",
+      "replyPrefix": "🤖 SeeAlpha："
+    },
+    "seealpha-bot": {
+      "enabled": true,
+      "soul": "seealpha",
+      "workspace": "seealpha",
+      "identity": "bot",
+      "lark": "seedao",
+      "listen": "all",
+      "capture": true,
+      "trigger": "mention",
+      "replyPrefix": ""
+    }
+  }
+}
